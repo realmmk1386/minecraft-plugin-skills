@@ -1,0 +1,9 @@
+{
+  "name": "minecraft-plugin-studio",
+  "description": "Build and verify single-version and multi-version Minecraft Java plugins for Bukkit, Spigot, Paper, Purpur and Folia.",
+  "version": "1.1.0",
+  "author": {
+    "name": "realmmk1386"
+  },
+  "repository": "https://github.com/realmmk1386/minecraft-plugin-skills"
+}

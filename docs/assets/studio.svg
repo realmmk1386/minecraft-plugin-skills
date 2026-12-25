@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title">
+<title id="title">Minecraft Plugin Studio · Java Edition</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#101732"/><stop offset="1" stop-color="#335375"/></linearGradient>
+<g id="fir"><path fill="#142339" d="M-1 0v-5h-6v-3h2v-3h2v-2h-2v-3h2v-4h2v-4h2v4h2v4h2v3H3v2h2v3h2v3H1v5Z"/><path fill="#23736b" d="M-1-24h2v4h-2v3h-2v2h-2v-1h2v-4h2zM-3-13h4v2h-4v3h-2v2h-2v-2h2v-3h2z"/></g>
+</defs>
+<g transform="scale(4)" shape-rendering="crispEdges">
+<path fill="#14233e" d="M0 0h300v80H0z"/><path fill="url(#sky)" d="M0 0h300v80H0z"/>
+<rect x="0" y="17" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="169" y="42" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="102" y="10" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="108" y="11" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="299" y="23" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="182" y="33" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="66" y="38" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="228" y="41" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="23" y="21" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="128" y="27" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="189" y="5" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="110" y="13" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="275" y="35" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="281" y="27" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="92" y="24" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="48" y="43" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="108" y="50" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="275" y="44" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="152" y="41" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="220" y="28" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="69" y="41" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="195" y="2" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="268" y="22" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="70" y="28" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="201" y="44" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="292" y="41" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="20" y="34" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="270" y="6" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="193" y="35" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="151" y="49" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="167" y="38" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="132" y="49" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="77" y="38" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="147" y="7" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="117" y="33" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="176" y="49" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="283" y="19" width="1" height="1" fill="#93b9df" opacity="0.7"/>
+<rect x="38" y="19" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="109" y="40" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="31" y="37" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="138" y="25" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<rect x="124" y="46" width="1" height="1" fill="#93b9df" opacity="0.3"/>
+<path fill="#ffde93" d="M248 10h14v14h-14z"/><path fill="#fff1c8" d="M249 11h12v12h-12z"/>
+<path fill="#516991" d="M219 25h13v-3h9v-2h10v3h7v3h-39zM270 15h7v-2h9v2h7v2h-23z"/>
+<path fill="#354d70" d="M0 80V68H0V68H12V66H24V63H36V61H48V64H60V66H72V63H84V62H96V60H108V56H120V59H132V61H144V57H156V51H168V48H180V52H192V47H204V40H216V36H228V32H240V39H252V44H264V41H276V37H288V34H300V32H300V80Z"/>
+<path fill="#233954" d="M0 80V70H0V70H12V68H24V66H36V69H48V67H60V65H72V66H84V64H96V65H108V63H120V60H132V62H144V59H156V61H168V57H180V54H192V49H204V46H216V51H228V54H240V50H252V53H264V55H276V49H288V45H300V43H300V80Z"/>
+<use xlink:href="#fir" transform="translate(187 64) scale(0.55)"/>
+<use xlink:href="#fir" transform="translate(201 64) scale(0.8)"/>
+<use xlink:href="#fir" transform="translate(262 65) scale(0.65)"/>
+<use xlink:href="#fir" transform="translate(276 60) scale(1.15)"/>
+<use xlink:href="#fir" transform="translate(292 58) scale(1.65)"/>
+<use xlink:href="#fir" transform="translate(176 67) scale(0.4)"/>
+<path fill="#101e32" d="M0 73h30v2h32v-3h36v2h39v-3h22v-3h20v-3h16v-3h21v3h15v3h24v-4h13v-5h15v-4h17v25H0z"/>
+<path fill="#40bb91" d="M0 72h30v2H0zM30 74h32v2H30zM62 71h36v2H62zM98 73h39v2H98zM137 70h22v2h-22zM159 67h20v2h-20zM179 64h16v2h-16zM195 61h21v2h-21zM216 64h15v2h-15zM231 67h24v2h-24zM255 63h13v2h-13zM268 58h15v2h-15zM283 54h17v2h-17z"/>
+<path fill="#0c1729" d="M209 63V41h4v-4h4v-4h4v-4h4v-4h5v4h4v4h4v4h4v4h4v5h-4v19h-33z"/>
+<path fill="#8a4846" d="M213 43h25v21h-25z"/><path fill="#c5784d" d="M215 44h21v18h-21z"/>
+<path fill="#253148" d="M207 43v-3h4v-4h4v-4h4v-4h4v-4h8v4h4v4h4v4h4v4h4v3z"/>
+<path fill="#74e4ae" d="M207 40h4v-4h4v-4h4v-4h4v-4h8v3h-7v4h-4v4h-4v4h-4v4h-5z"/>
+<path fill="#142339" d="M222 64V49h8v15zM214 48h6v8h-6zM232 48h6v8h-6zM223 34h7v7h-7z"/>
+<path fill="#ffda87" d="M215 49h4v5h-4zM233 49h4v5h-4zM225 36h3v3h-3zM227 56h1v1h-1z"/>
+<path fill="#a5ffd5" d="M17 16h3v-3h3v3h3v3h-3v3h-3v-3h-3z"/>
+</g>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="121" y="77" fill="#a5ffd5" font-weight="bold" font-size="18" letter-spacing="4">JAVA EDITION</text>
+<text x="65" y="159" fill="#f3f8ff" font-weight="bold" font-size="57" letter-spacing="-2">Minecraft Plugin Studio</text>
+<text x="69" y="207" fill="#c2d8ea" font-size="24">Codex   ·   Claude Code   ·   Antigravity</text>
+</g></svg>

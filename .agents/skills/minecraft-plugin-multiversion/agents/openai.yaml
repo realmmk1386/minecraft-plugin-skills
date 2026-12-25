@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minecraft Plugin Studio"
+  short_description: "Build and test Java plugins across server versions"
+  default_prompt: "Use $minecraft-plugin-multiversion to build and verify my server plugin."

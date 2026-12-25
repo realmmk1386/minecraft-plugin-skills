@@ -1,0 +1,20 @@
+{
+  "name": "minecraft-plugin-studio",
+  "interface": {
+    "displayName": "Minecraft Plugin Studio"
+  },
+  "plugins": [
+    {
+      "name": "minecraft-plugin-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/minecraft-plugin-studio"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
