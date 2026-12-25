@@ -3,6 +3,13 @@
 </p>
 
 <p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-64E5B0?style=for-the-badge&amp;labelColor=14233E" alt="MIT License"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/Codex-193751?style=for-the-badge" alt="Codex"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/Claude%20Code-963F24?style=for-the-badge" alt="Claude Code"></a>
+  <a href="#install"><img src="https://img.shields.io/badge/Antigravity-344990?style=for-the-badge" alt="Antigravity"></a>
+</p>
+
+<p align="center">
   <strong>Build Java server plugins for one release or across generations.</strong><br>
   Bukkit &nbsp;·&nbsp; Spigot &nbsp;·&nbsp; Paper &nbsp;·&nbsp; Purpur &nbsp;·&nbsp; Folia
 </p>
